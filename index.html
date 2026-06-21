@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-p6O1fB2jxw4B7Y3eZ1G5kYXIrK7AeXTED6/2VlXh5F5lFeh2RZz5r7cB3xS8YqKJm1n5E0u1zv5Bz8mQJ5v5yw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<!-- Navbar -->
+<nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold">Portfolio</h1>
+
+        <ul class="hidden md:flex gap-8 font-medium">
+            <li><a href="#home" class="hover:text-blue-600">Home</a></li>
+            <li><a href="#about" class="hover:text-blue-600">Tentang</a></li>
+            <li><a href="#contact" class="hover:text-blue-600">Kontak</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero / Perkenalan -->
+<section id="home" class="min-h-screen flex items-center">
+    <div class="max-w-6xl mx-auto px-6 w-full">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <div>
+                <span class="text-blue-600 font-semibold">
+                    HOLAAA ><
+                </span>
+
+                <h1 id="typing-text" class="text-4xl md:text-6xl font-bold mt-3">
+                 </h1>
+
+                
+
+                
+            </div>
+
+            <div class="flex justify-center">
+                <img src="img/gcaniiroom.jpeg"
+                     alt="Foto Profil"
+                     class="rounded-3xl shadow-xl">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Tentang Saya -->
+<section id="about" class="py-24 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold">
+                About ANIIROOM
+            </h2>
+
+            <p class="text-slate-600 mt-4">
+                GC ini berawal dari 2 orang manusia yang ingin membuat sebuah gc yang isinya tentang hal-hal yang mereka sukai,
+                 seperti anime, manga,game, manhwa, dan lain-lain. sehingga terciptalah aniiroom ini,sebagai pengwujud khayalan mereka.
+                 selamat datangg bagi member-member yang join, kami harap kalian betah di sini
+                 salam dari kami
+                 -Azuka
+                 -Chito
+            </p>
+        </div>
+
+        
+
+    </div>
+</section>
+
+<!-- Minat / Skill -->
+
+
+<!-- Footer -->
+<!-- FOOTER -->
+<footer id="contact" class="bg-slate-950 text-white py-16">
+
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Gabung Bersama ANIIROOM!! dan jelajahi dunia fantasi muu!
+        </h2>
+
+        <p class="text-slate-400 max-w-2xl mx-auto mb-8">
+            Komunitas untuk para pecinta Anime, Manga, Manhwa, dan Game.
+            Temukan teman baru, berdiskusi, berbagi rekomendasi,
+            dan nikmati suasana komunitas yang nyaman.
+            selain ngobrolin fiksi, kalian juga boleh ngobrolin hal-hal random lainnya ^^
+        </p>
+
+        <!-- Tombol WhatsApp -->
+        <a href="https://chat.whatsapp.com/BaYCBRAQ4335O9O6kcpFZq"
+           target="_blank"
+           class="inline-flex items-center gap-3 bg-green-500 hover:bg-green-600 px-8 py-4 rounded-xl text-lg font-semibold transition duration-300 shadow-lg">
+
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+
+            Join WhatsApp
+
+        </a>
+
+        <!-- Sosial Media -->
+        
+
+        <!-- Garis -->
+        <div class="border-t border-slate-800 mt-10 pt-6">
+
+            <p class="text-slate-500 text-sm">
+                © 2026 ANIIROOM Community. All Rights Reserved.
+            </p>
+
+            <p class="text-slate-600 text-xs mt-2">
+                Made with ❤️ by Azuka & Chito
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://chat.whatsapp.com/LINK_GRUP_KAMU"
+   target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 w-16 h-16 rounded-full flex items-center justify-center shadow-2xl text-white text-3xl transition duration-300">
+
+   <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<script>
+
+// Efek Typing
+const text = "SELAMAT DATANG DI ANIIROOM!!";
+let index = 0;
+
+function typeText(typingElement) {
+    if (!typingElement) return;
+
+    if (index < text.length) {
+        typingElement.innerHTML += text.charAt(index);
+        index++;
+        setTimeout(() => typeText(typingElement), 100);
+    }
+}
+
+// Navbar saat scroll
+window.addEventListener("scroll", () => {
+    const navbar = document.querySelector("nav");
+
+    if (window.scrollY > 50) {
+        navbar.classList.add(
+            "shadow-lg",
+            "backdrop-blur-md"
+        );
+    } else {
+        navbar.classList.remove(
+            "shadow-lg",
+            "backdrop-blur-md"
+        );
+    }
+});
+
+// Hero Fade In
+window.addEventListener("DOMContentLoaded", () => {
+    const hero = document.querySelector("#home");
+    const typingElement = document.getElementById("typing-text");
+
+    if (hero) {
+        hero.style.opacity = "0";
+        hero.style.transform = "translateY(20px)";
+
+        setTimeout(() => {
+            hero.style.transition = "all 1s ease";
+            hero.style.opacity = "1";
+            hero.style.transform = "translateY(0)";
+        }, 100);
+    }
+
+    typeText(typingElement);
+});
+
+</script>
+
+</body>
+</html>
